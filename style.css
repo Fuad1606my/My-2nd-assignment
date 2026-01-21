@@ -230,8 +230,8 @@ align-items: center;
 .back-container{
     background-color: #2d2061;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: space-around;
+    align-items: space-around;
     text-align: center;
     background-image: url(../assets/hero-bg.png);
     background-repeat: no-repeat;
